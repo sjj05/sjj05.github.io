@@ -1,3 +1,14 @@
 body{
-    font-family: Georgia, 'Times New Roman', Times, serif
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.codeBlock{
+    font-family: monospace;
+    background-color: gainsboro;
+    border: 1px solid black;
+
+    margin: 10px;
+    padding: 1px;
+
+    border-radius: 5px;
 }
